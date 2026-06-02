@@ -1,0 +1,1 @@
+Download the truth power spectra from https://drive.google.com/drive/folders/1duJHKrZ8tEWlFNZ9ClOtTbzlSwSzBwol?usp=drive_link

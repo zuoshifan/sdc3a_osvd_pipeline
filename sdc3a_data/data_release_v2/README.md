@@ -1,0 +1,1 @@
+Download the sdc3a image cube data from https://drive.google.com/drive/folders/13hHi5KJlX2GUrSJxuhCEqsjo0s5UgCXp?usp=sharing
